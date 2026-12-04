@@ -161,7 +161,7 @@ main {
     position: relative;
     min-height: 360px;
     overflow: hidden;
-    border: 6px solid #fffaf3;
+    border: 6px solid #3c3c3c;
     border-radius: 14px;
     background-color: #b9dbe0;
     box-shadow: 0 8px 24px rgb(60 60 60 / 12%);
