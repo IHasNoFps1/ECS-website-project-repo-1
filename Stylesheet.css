@@ -231,6 +231,47 @@ main {
     line-height: 1.75;
 }
 
+.names-page {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 48px 32px 64px;
+}
+
+.names-page h1 {
+    margin: 0 0 10px;
+    font-size: clamp(2rem, 5vw, 3rem);
+}
+
+.names-intro {
+    max-width: 720px;
+    margin: 0 0 28px;
+    line-height: 1.6;
+}
+
+.cat-name-list {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    grid-template-rows: repeat(25, auto);
+    grid-auto-flow: column;
+    gap: 6px 20px;
+    margin: 0;
+    padding: 24px 24px 24px 52px;
+    border-radius: 16px;
+    background-color: #fffaf3;
+    box-shadow: 0 10px 28px rgb(60 60 60 / 12%);
+}
+
+.cat-name-list li {
+    padding: 7px 4px;
+    border-bottom: 1px solid #eadfce;
+    line-height: 1.4;
+}
+
+.cat-name-list li::marker {
+    color: #7b5734;
+    font-weight: bold;
+}
+
 .history-page {
     max-width: 1120px;
     margin: 0 auto;
@@ -390,6 +431,18 @@ main {
         aspect-ratio: 16 / 10;
     }
 
+    .names-page {
+        padding: 36px clamp(14px, 4vw, 24px);
+    }
+
+    .cat-name-list {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        grid-template-rows: none;
+        grid-auto-flow: row;
+        gap: 4px 12px;
+        padding: 18px 18px 18px 42px;
+    }
+
     .map-preview {
         min-height: 0;
     }
@@ -419,5 +472,11 @@ main {
     .history-row-reverse .history-image {
         grid-column: 1;
         grid-row: auto;
+    }
+}
+
+@media (max-width: 440px) {
+    .cat-name-list {
+        grid-template-columns: 1fr;
     }
 }
