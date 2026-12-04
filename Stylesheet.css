@@ -185,6 +185,49 @@ main {
     font-size: 0.75rem;
 }
 
+.history-page {
+    max-width: 1120px;
+    margin: 0 auto;
+    padding: 40px 24px 64px;
+}
+
+.history-title {
+    margin: 0 0 32px;
+    text-align: center;
+    font-size: clamp(2rem, 5vw, 3rem);
+}
+
+.history-section {
+    color: #ffffff;
+    width: min(100%, 780px);
+    margin-bottom: 28px;
+    padding: 24px 28px;
+    border-radius: 12px;
+    background-color: #3c3c3c;
+    box-shadow: 0 6px 20px rgb(60 60 60 / 10%);
+}
+
+.history-section:nth-child(even) {
+    margin-right: auto;
+}
+
+.history-section:nth-child(odd) {
+    margin-left: auto;
+}
+
+.history-section h2 {
+    margin: 0 0 12px;
+}
+
+.history-section p {
+    margin: 12px 0 0;
+    line-height: 1.7;
+}
+
+.history-section p:first-of-type {
+    margin-top: 0;
+}
+
 @media (hover: none), (max-width: 640px) {
     .site-header {
         height: auto;
@@ -261,5 +304,15 @@ main {
     .socal-map {
         min-height: 220px;
         height: auto;
+    }
+
+    .history-page {
+        padding: 32px 18px 48px;
+    }
+
+    .history-section {
+        width: 100%;
+        margin: 0 0 20px;
+        padding: 20px;
     }
 }
