@@ -5,7 +5,7 @@
 body {
     margin: 0;
     font-family: Arial, sans-serif;
-    background-color: rgb(252, 217, 171);
+    background-color: #fcd9ab;
 }
 
 #NavLogo {
@@ -15,7 +15,7 @@ body {
 
 .site-header {
     position: relative;
-    background-color: rgb(60, 60, 60);
+    background-color: #3c3c3c;
     height: 8px;
     overflow: visible;
     transition: height 180ms ease;
@@ -66,7 +66,7 @@ body {
 }
 
 .brand {
-    color: rgba(252, 217, 171, 0.842);
+    color: #fcd9ab;
     font-size: 1.25rem;
     font-weight: bold;
     text-decoration: none;
@@ -81,7 +81,7 @@ body {
 
 .nav-links a {
     display: block;
-    color: rgba(252, 217, 171, 0.842);
+    color: #fcd9ab;
     padding: 16px;
     text-decoration: none;
 }
@@ -89,8 +89,8 @@ body {
 .nav-links a:hover,
 .nav-links a:focus,
 .nav-links a.active {
-    background-color: rgba(252, 217, 171, 0.842);
-    color: rgb(60, 60, 60);
+    background-color: #fcd9ab;
+    color: #3c3c3c;
     font-weight: bold;
 }
 
