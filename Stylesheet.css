@@ -6,6 +6,7 @@ body {
     margin: 0;
     font-family: Arial, sans-serif;
     background-color: #fcd9ab;
+    color: #3c3c3c;
 }
 
 #NavLogo {
@@ -94,9 +95,100 @@ body {
     font-weight: bold;
 }
 
+main {
+    padding: 64px 24px;
+}
+
+.finder {
+    display: grid;
+    grid-template-columns: minmax(240px, 0.8fr) minmax(320px, 1.2fr);
+    gap: 40px;
+    align-items: center;
+    max-width: 1080px;
+    margin: 0 auto;
+}
+
+.finder-content {
+    max-width: 400px;
+}
+
+.eyebrow {
+    margin: 0 0 8px;
+    color: #7b5734;
+    font-size: 0.85rem;
+    font-weight: bold;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+}
+
+.finder h1 {
+    margin: 0;
+    font-size: clamp(2rem, 5vw, 3rem);
+}
+
+.finder-intro {
+    margin: 12px 0 28px;
+    line-height: 1.5;
+}
+
+.location-form {
+    display: grid;
+    gap: 10px;
+}
+
+.location-form label {
+    margin-top: 6px;
+    font-weight: bold;
+}
+
+.location-form input {
+    width: 100%;
+    min-height: 48px;
+    padding: 12px 14px;
+    border: 1px solid #9a7958;
+    border-radius: 6px;
+    background-color: #fffaf3;
+    color: #3c3c3c;
+    font: inherit;
+}
+
+.location-form input:focus {
+    outline: 3px solid #7b5734;
+    outline-offset: 2px;
+}
+
+.map-preview {
+    position: relative;
+    min-height: 360px;
+    overflow: hidden;
+    border: 6px solid #fffaf3;
+    border-radius: 14px;
+    background-color: #b9dbe0;
+    box-shadow: 0 8px 24px rgb(60 60 60 / 12%);
+}
+
+.socal-map {
+    display: block;
+    width: 100%;
+    min-height: 348px;
+    height: 100%;
+}
+
+.map-caption {
+    position: absolute;
+    right: 12px;
+    bottom: 8px;
+    margin: 0;
+    padding: 5px 8px;
+    border-radius: 4px;
+    background-color: #fffaf3;
+    font-size: 0.75rem;
+}
+
 @media (hover: none), (max-width: 640px) {
     .site-header {
-        height: 56px;
+        height: auto;
+        min-height: 56px;
     }
 
     .site-header::before {
@@ -104,9 +196,70 @@ body {
     }
 
     .navbar {
-        height: 56px;
+        height: auto;
+        min-height: 56px;
         overflow: visible;
         opacity: 1;
         transform: none;
+    }
+}
+
+@media (max-width: 700px) {
+    main {
+        padding: 32px clamp(14px, 4vw, 24px);
+    }
+
+    .site-header {
+        height: auto;
+        min-height: 56px;
+    }
+
+    .site-header::before {
+        display: none;
+    }
+
+    .navbar {
+        height: auto;
+        min-height: 56px;
+        flex-wrap: wrap;
+        gap: 0 12px;
+        padding: 6px 12px;
+    }
+
+    #NavLogo {
+        width: 42px;
+        height: 42px;
+    }
+
+    .brand {
+        font-size: clamp(1rem, 4vw, 1.25rem);
+    }
+
+    .nav-links {
+        flex: 1 0 100%;
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    .nav-links a {
+        padding: 10px clamp(8px, 2.5vw, 16px);
+    }
+
+    .finder {
+        grid-template-columns: 1fr;
+        gap: 24px;
+    }
+
+    .finder-content {
+        max-width: none;
+    }
+
+    .map-preview {
+        min-height: 0;
+    }
+
+    .socal-map {
+        min-height: 220px;
+        height: auto;
     }
 }
